@@ -1,0 +1,13 @@
+Portfolio Summary
+----------------------------
+Stock: GOOGL
+Price: $140
+Quantity: 2
+Investment Value: $280
+
+Stock: TSLA
+Price: $250
+Quantity: 3
+Investment Value: $750
+
+Total Investment Value: $1030
